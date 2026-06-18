@@ -1,0 +1,34 @@
+[
+  {
+    "bbox": [
+      145,
+      231,
+      269,
+      295
+    ],
+    "confidence": 0.9208055138587952,
+    "raw_text": "T999CA99",
+    "normalized_text": "T999CA99",
+    "final_text": "T999CA99",
+    "is_valid_format": true,
+    "status": "valid",
+    "ocr_crop": "padding_0.00",
+    "ocr_variant": "original"
+  },
+  {
+    "bbox": [
+      582,
+      433,
+      701,
+      452
+    ],
+    "confidence": 0.8144662976264954,
+    "raw_text": "B009EPA77",
+    "normalized_text": "B009EPA77",
+    "final_text": "B009EP477",
+    "is_valid_format": true,
+    "status": "corrected_by_format",
+    "ocr_crop": "padding_0.00",
+    "ocr_variant": "original"
+  }
+]

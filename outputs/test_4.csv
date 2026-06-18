@@ -1,0 +1,3 @@
+bbox,confidence,raw_text,normalized_text,final_text,is_valid_format,status,ocr_crop,ocr_variant
+"[145, 231, 269, 295]",0.9208055138587952,T999CA99,T999CA99,T999CA99,True,valid,padding_0.00,original
+"[582, 433, 701, 452]",0.8144662976264954,B009EPA77,B009EPA77,B009EP477,True,corrected_by_format,padding_0.00,original
